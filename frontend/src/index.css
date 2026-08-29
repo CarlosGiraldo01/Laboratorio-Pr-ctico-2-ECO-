@@ -1,0 +1,34 @@
+@import "tailwindcss";
+
+@theme {
+  --color-paper-night: #111214;
+  --color-surface-night: #232629;
+  --color-ink-night: #f7f7f5;
+  --color-muted-night: #b0b5bb;
+  --color-pine-night: #F74200;
+  --color-pine-night-dark: #d1493f;
+  --color-brick-night: #AE1C00;
+  --color-brick-night-dark: #d1493f;
+  --color-border-night: #45494e;
+
+  --font-display: "Cause", system-ui, sans-serif;
+  --font-sans: "Sono", system-ui, sans-serif;
+}
+
+
+body {
+ --overlay: rgba(45, 46, 48, 0.85);
+
+  background-color: var(--color-paper);
+  background-image:
+    linear-gradient(var(--overlay)),
+    url("https://w0.peakpx.com/wallpaper/662/357/HD-wallpaper-reddit-with-orange-eyes-in-black-background-reddit.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+}
+
